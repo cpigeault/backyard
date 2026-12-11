@@ -25,8 +25,8 @@ function corps() {
 
     <div class="carte carte--teinte c-pomme rangee">
       <span class="colonne">
-        <span class="compteur"><b>${serie}</b><span>${serie === 1 ? 'jour' : 'jours'}</span></span>
-        <span class="petit" style="color:var(--cd)">d'affilée sans louper ce qui était posé</span>
+        <span class="compteur"><b>${serie}</b><span>${serie === 1 ? 'séance' : 'séances'}</span></span>
+        <span class="petit" style="color:var(--cd)">d'affilée, sans en louper une. Les repos ne cassent rien.</span>
       </span>
       <span class="etoile etoile--pleine pousse">${etoile(52, true)}</span>
     </div>
