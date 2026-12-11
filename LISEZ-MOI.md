@@ -13,11 +13,19 @@ powershell -ExecutionPolicy Bypass -File serveur.ps1
 Puis `http://localhost:8081`. Ouvrir `index.html` directement depuis le disque
 ne marche pas : les modules ES et le service worker sont bloqués en `file://`.
 
+## En ligne
+
+https://cpigeault.github.io/backyard/ — GitHub Pages, branche `main`, racine
+du dépôt. Chaque `git push` republie le site une à deux minutes plus tard.
+
+Quand tu modifies un fichier de l'appli, incrémente `VERSION` dans `sw.js` :
+sinon les téléphones qui l'ont installée gardent l'ancienne version en cache.
+
 ## Installer sur le téléphone
 
-Il faut du `https`, donc un hébergement. Le plus simple reste GitHub Pages,
-comme pour Médiator. Une fois la page ouverte dans Chrome sur Android :
-menu ⋮ → « Ajouter à l'écran d'accueil ».
+Ouvrir l'adresse ci-dessus dans Chrome sur Android, puis menu ⋮ →
+« Ajouter à l'écran d'accueil ». L'appli s'ouvre ensuite en plein écran et
+fonctionne sans réseau.
 
 ## Comment c'est rangé
 
