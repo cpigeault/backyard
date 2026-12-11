@@ -8,7 +8,7 @@
  * hors réseau, l'appli s'affiche avec la police système. C'est volontaire.
  */
 
-const VERSION = 'backyard-v1';
+const VERSION = 'backyard-v2';
 
 const FICHIERS = [
   '.',
@@ -16,6 +16,9 @@ const FICHIERS = [
   'styles.css',
   'app.js',
   'icone.svg',
+  'icone-192.png',
+  'icone-512.png',
+  'icone-maskable-512.png',
   'manifest.webmanifest',
   'lib/store.js',
   'lib/plan.js',
