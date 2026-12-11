@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+  <rect width="192" height="192" rx="40" fill="#15232B"/>
+  <!-- Le profil d'un tour : la montée longue, le sommet, la descente. -->
+  <path d="M28 132 L58 120 L84 74 L104 56 L124 72 L150 112 L164 132 Z" fill="#FF5C00" opacity="0.18"/>
+  <path d="M28 132 L58 120 L84 74 L104 56 L124 72 L150 112 L164 132"
+        fill="none" stroke="#FF5C00" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+  <!-- L'étoile de travers, comme dans l'appli. -->
+  <path d="M104 24 L113 41 L132 42 L118 55 L122 74 L104 64 L86 74 L89 56 L76 42 L95 40 Z"
+        fill="#8CCB1E"/>
+</svg>

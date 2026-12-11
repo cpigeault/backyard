@@ -1,0 +1,16 @@
+{
+  "name": "Backyard — 10 avril",
+  "short_name": "Backyard",
+  "description": "Ton plan d'entraînement pour le backyard du 10 avril 2027.",
+  "lang": "fr",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F4F7F8",
+  "theme_color": "#F4F7F8",
+  "icons": [
+    { "src": "icone.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icone.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}
